@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CarMash — Ranking de Marcas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="wrap">
+    <h1>CarMash</h1>
+    <p class="sub">Algoritmo de comparación A/B + Ranking Elo</p>
+  </header>
+
+  <main class="wrap grid">
+
+    <section class="card">
+      <h2>1) Configuración</h2>
+
+      <label>Tipo de comprador</label>
+      <select id="segmentSelect"></select>
+
+      <label>Objetivo de evaluación</label>
+      <select id="contextSelect"></select>
+
+      <div class="row">
+        <button id="btnNewPair" class="ghost">Nuevo duelo</button>
+        <button id="btnReset" class="danger">Reiniciar</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2) Elige la mejor marca</h2>
+      <p id="question" class="question">—</p>
+
+      <div class="duel">
+        <button id="btnA" class="pick">
+          <span class="tag">A</span>
+          <span id="labelA" class="title">—</span>
+        </button>
+
+        <button id="btnB" class="pick">
+          <span class="tag">B</span>
+          <span id="labelB" class="title">—</span>
+        </button>
+      </div>
+
+      <div class="row">
+        <button id="btnExport" class="ghost">Exportar CSV</button>
+        <button id="btnShowTop" class="primary">Ver Ranking</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3) Top 10</h2>
+      <div id="topBox" class="topbox"></div>
+    </section>
+
+  </main>
+
+  <footer class="wrap foot">
+    <small>El ranking depende de decisiones humanas. No es neutral.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
